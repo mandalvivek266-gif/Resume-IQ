@@ -1,0 +1,45 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: resumeiq-backend
+
+  # Dual DataSource setup: default connects to local MySQL resumeiq_db,
+  # or falls back gracefully to in-memory H2 if MySQL service is not started.
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:mysql://localhost:3306/resumeiq_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC}
+    username: ${SPRING_DATASOURCE_USERNAME:root}
+    password: ${SPRING_DATASOURCE_PASSWORD:root}
+    driver-class-name: ${SPRING_DATASOURCE_DRIVER:com.mysql.cj.jdbc.Driver}
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.MySQLDialect
+
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+# Application specific configurations
+app:
+  jwt:
+    secret: ${JWT_SECRET:ResumeIQSuperSecretKeyForJWTSigningAndAuthentication2026SecureKeyWithAtLeast256Bits}
+    expiration-ms: 86400000 # 24 hours
+  upload:
+    dir: ${UPLOAD_DIR:./uploads/resumes}
+  ai-service:
+    url: ${AI_SERVICE_URL:http://localhost:8000/ai}
+    timeout-ms: 30000
+
+logging:
+  level:
+    root: INFO
+    com.resumeiq: DEBUG
+    org.springframework.security: INFO

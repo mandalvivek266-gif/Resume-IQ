@@ -1,0 +1,38 @@
+Alex Mercer
+Email: alex.mercer@example.com | Phone: (555) 019-2834 | GitHub: github.com/alexmercer | LinkedIn: linkedin.com/in/alexmercer
+Location: San Francisco, CA
+
+PROFESSIONAL SUMMARY
+Proactive Software Engineer with 2+ years of experience specializing in Java, Spring Boot, React.js, and relational database systems. Proven track record in architecting RESTful microservices, optimizing database performance, and building responsive client applications.
+
+TECHNICAL SKILLS
+- Programming Languages: Java, Python, JavaScript, TypeScript, SQL, HTML, CSS
+- Frameworks & Libraries: Spring Boot, Spring Data JPA, Spring Security, Hibernate, React.js, Node.js, Express.js, Tailwind CSS
+- Databases & Storage: MySQL, PostgreSQL, Redis
+- Tools & DevOps: Git, GitHub, Docker, Maven, Postman, Linux, JUnit, Mockito
+- Methodologies: Agile, Scrum, REST APIs, Microservices, Object-Oriented Programming
+
+PROFESSIONAL EXPERIENCE
+Junior Software Engineer | TechPulse Solutions, San Francisco, CA
+June 2024 – Present
+- Architected and maintained 14+ RESTful microservice endpoints using Spring Boot and JPA, handling 50k+ daily transactions.
+- Reduced API response latency by 35% through indexing MySQL queries and implementing Redis caching layers.
+- Developed dynamic, accessible user interfaces using React.js and Tailwind CSS, increasing user session engagement by 28%.
+- Implemented stateless JWT token authentication and role-based authorization filters using Spring Security.
+- Containerized development environments using Docker and automated CI/CD pipeline tests with GitHub Actions.
+
+Software Engineering Intern | DataFlow Systems, San Jose, CA
+January 2024 – May 2024
+- Assisted in developing customer onboarding workflows using Java and Spring Boot.
+- Built reusable React component libraries integrated with REST APIs.
+- Wrote unit and integration test suites using JUnit 5 and Mockito, achieving 82% code coverage.
+
+PROJECTS
+CloudTask – Distributed Task Management Platform
+- Built a full-stack task orchestration platform utilizing Spring Boot, React.js, and MySQL.
+- Implemented real-time status updates using WebSockets and automated background notifications.
+- Deployed application on AWS EC2 with Docker containerization.
+
+EDUCATION
+Bachelor of Science in Computer Science | University of California, Davis
+Graduated: May 2024 | GPA: 3.8/4.0
