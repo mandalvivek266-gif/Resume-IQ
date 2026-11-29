@@ -43,11 +43,10 @@ COPY --from=builder /build/target/resumeiq-backend-1.0.0.jar ./app.jar
 COPY docker-entrypoint.sh ./
 RUN chmod +x docker-entrypoint.sh
 
-# Default environment configuration
+# Environment variables
 ENV SPRING_PROFILES_ACTIVE=h2 \
-    PORT=8080 \
+    AI_SERVICE_HOST=127.0.0.1 \
+    AI_SERVICE_PORT=8000 \
     AI_SERVICE_URL=http://127.0.0.1:8000/ai
-
-EXPOSE 8080
 
 CMD ["./docker-entrypoint.sh"]
