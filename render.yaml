@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: resumeiq-ai-analyzer
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    region: oregon
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: h2
+      - key: PORT
+        value: 10000
+      - key: AI_SERVICE_URL
+        value: http://127.0.0.1:8000/ai
